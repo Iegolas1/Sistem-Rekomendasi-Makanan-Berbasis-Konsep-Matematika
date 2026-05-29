@@ -1,0 +1,51 @@
+nama,kategori,harga,jarak,rating,waktu_tunggu,deskripsi
+Nasi Padang Sederhana,Nasi,18000,150,4.5,10,Nasi padang lauk pilihan sambal khas Minang
+Mie Ayam Pak Budi,Mie,12000,200,4.2,8,Mie ayam kenyal kuah kaldu gurih topping jamur
+Warung Pecel Lele Bu Sari,Lauk-Pauk,15000,300,4.3,12,Lele goreng garing sambal terasi lalapan segar
+Bakso Solo Pak Harto,Bakso,14000,180,4.6,7,Bakso daging sapi pilihan kuah bening gurih
+Nasi Goreng Spesial,Nasi,16000,250,4.1,10,Nasi goreng telur ayam sayuran segar
+Bubur Ayam Pak Udin,Sarapan,10000,120,4.4,5,Bubur lembut ayam suwir cakwe dan kerupuk
+Soto Betawi Asli,Soto,20000,400,4.7,15,Soto betawi santan daging sapi dan kentang
+Ayam Penyet Bu Tini,Ayam,22000,280,4.5,12,Ayam goreng penyet sambal bawang dan lalapan
+Gado-Gado Pak Anto,Sayuran,13000,160,4.3,8,Gado-gado sayuran segar bumbu kacang pilihan
+Ketoprak Jakarta,Sayuran,11000,220,4.0,6,Ketoprak tahu tempe bumbu kacang dan kerupuk
+Martabak Telur Spesial,Snack,18000,350,4.4,20,Martabak telur isi daging daun bawang rempah
+Indomie Rebus Spesial,Mie,8000,100,3.8,5,Indomie rebus telur dan sayuran segar
+Nasi Uduk Betawi,Nasi,14000,190,4.5,8,Nasi uduk gurih berbagai lauk dan sambal kacang
+Siomay Bandung,Snack,12000,130,4.2,10,Siomay ikan bumbu kacang khas Bandung
+Tekwan Palembang,Soto,16000,420,4.6,12,Tekwan ikan tenggiri kuah segar dan jamur
+Nasi Campur Bali,Nasi,25000,500,4.8,15,Nasi campur khas Bali lauk lengkap sambal matah
+Sate Ayam Madura,Daging,20000,350,4.5,20,Sate ayam Madura bumbu kacang dan lontong
+Pempek Kapal Selam,Snack,15000,280,4.3,10,Pempek isi telur kuah cuka khas Palembang
+Rendang Daging,Lauk-Pauk,35000,600,4.9,5,Rendang daging sapi empuk bumbu rempah kaya
+Sop Buntut Spesial,Soto,45000,700,4.7,15,Sop buntut sapi kuah bening dan sayuran segar
+Nasi Liwet Solo,Nasi,22000,380,4.6,10,Nasi liwet khas Solo ayam telur dan areh
+Rujak Cingur,Sayuran,16000,240,4.1,8,Rujak cingur khas Surabaya bumbu petis udang
+Pindang Patin,Ikan,28000,450,4.5,12,Ikan patin masak pindang bumbu asam pedas
+Kangkung Terasi,Sayuran,10000,170,3.9,5,Tumis kangkung bumbu terasi cabai rawit
+Nasi Bebek Goreng,Nasi,30000,520,4.7,15,Bebek goreng empuk nasi dan sambal korek
+Lontong Sayur Padang,Sarapan,15000,200,4.4,8,Lontong sayur nangka rendang sambal ijo
+Kwetiau Goreng,Mie,18000,310,4.2,10,Kwetiau goreng ayam telur dan sayuran segar
+Coto Makassar,Soto,25000,480,4.8,15,Coto sapi khas Makassar ketupat bawang goreng
+Ayam Bakar Taliwang,Ayam,32000,550,4.6,20,Ayam bakar pedas khas Lombok dengan sambal plecing
+Mie Kocok Bandung,Mie,16000,270,4.3,8,Mie kocok kikil sapi kuah gurih khas Bandung
+Nasi Kuning Spesial,Nasi,13000,140,4.1,7,Nasi kuning ayam goreng telur balado lalapan
+Soto Lamongan,Soto,17000,290,4.5,10,Soto ayam Lamongan koya gurih dan telur rebus
+Tahu Tempe Goreng,Lauk-Pauk,8000,110,3.7,3,Tahu dan tempe goreng crispy dengan sambal kecap
+Pecel Madiun,Sayuran,12000,180,4.2,6,Pecel sayuran bumbu kacang pedas khas Madiun
+Bakwan Jagung,Snack,7000,90,3.9,3,Bakwan jagung crispy dengan cabai rawit goreng
+Sate Kambing Spesial,Daging,35000,620,4.8,25,Sate kambing muda empuk bumbu kecap dan bawang
+Nasi Rawon,Nasi,23000,400,4.6,10,Rawon daging sapi hitam bumbu kluwek khas Jawa Timur
+Mie Aceh Spesial,Mie,22000,460,4.7,15,Mie Aceh kuah daging udang rempah khas Aceh
+Ikan Bakar Jimbaran,Ikan,55000,850,4.9,25,Ikan bakar bumbu Jimbaran sambal matah lalapan
+Ayam Geprek Super Pedas,Ayam,20000,320,4.4,10,Ayam geprek sambal rawit super pedas nasi hangat
+Nasi Tempong Banyuwangi,Nasi,18000,360,4.5,8,Nasi tempong sayur urap lauk dan sambal pedas
+Tahu Gejrot Cirebon,Snack,9000,140,4.0,5,Tahu gejrot kuah pedas manis khas Cirebon
+Rawon Surabaya Asli,Soto,26000,430,4.7,12,Rawon sapi hitam khas Surabaya taoge dan sambal
+Sop Iga Sapi,Soto,40000,680,4.6,15,Iga sapi empuk kuah bening dan sayuran segar
+Mie Godok Jawa,Mie,14000,210,4.1,8,Mie godok kuah kaldu telur dan sayuran Jawa
+Klepon Hijau,Snack,5000,80,4.3,2,Klepon isi gula merah taburan kelapa parut
+Onde-Onde Wijen,Snack,6000,95,4.2,3,Onde-onde isi kacang hijau taburan wijen gurih
+Dawet Ayu,Minuman,8000,120,4.5,3,Dawet ayu khas Banjarnegara santan dan gula jawa
+Es Teler Segar,Minuman,12000,160,4.4,5,Es teler alpukat kelapa muda kolang-kaling segar
+Nasi Soto Ayam,Soto,19000,230,4.3,10,Nasi plus soto ayam kuah kuning rempah pilihan
